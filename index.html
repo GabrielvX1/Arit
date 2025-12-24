@@ -80,7 +80,7 @@
       margin-top:18px;
     }
 
-    /* Carta (con fondo fijo proporcionado) */
+    /* Carta (con fondo fijo) */
     .letter{
       position:relative;
       background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
@@ -93,7 +93,6 @@
       min-height:420px;
     }
 
-    /* Fondo de la carta: usamos la imagen que pediste */
     .letter .bg-slideshow {
       position:absolute;
       inset:0;
@@ -108,7 +107,7 @@
       background-size:cover;
       filter: saturate(0.95) brightness(0.46) contrast(0.98) blur(1.5px);
       transform: scale(1.04);
-      opacity:1; /* visible por defecto, imagen fija */
+      opacity:1;
     }
 
     .letter .bg-overlay {
@@ -175,7 +174,6 @@
       background:linear-gradient(180deg, rgba(0,0,0,0.35), rgba(0,0,0,0.45));
     }
 
-    /* Collage grid */
     .collage{
       display:grid;
       grid-template-columns: repeat(2, 1fr);
@@ -202,7 +200,6 @@
       box-shadow: 0 12px 30px rgba(0,0,0,0.6);
     }
 
-    /* Lightbox */
     .lightbox{
       position:fixed;
       inset:0;
@@ -247,23 +244,23 @@
           <!-- Overlay para legibilidad -->
           <div class="bg-overlay" aria-hidden="true"></div>
 
-          <!-- Contenido real encima del fondo -->
+          <!-- Contenido (texto corregido) -->
           <div class="inner">
-            <p><em>🌌 Entre acordes y melodías, la vida nos regala encuentros inesperados.</em> Como si una canción de Gustavo Cerati hubiera tejido los hilos invisibles del destino, nuestras historias se cruzaron y descubrí que la amistad puede nacer en los lugares más mágicos.</p>
+            <p><em>🌌 Entre acordes y melodías, la vida nos regala encuentros inesperados.</em> Como si una canción hubiese tejido los hilos invisibles del destino, nuestras historias se cruzaron y descubrí que la amistad puede nacer en los lugares más mágicos.</p>
 
             <h2>Querida Arit</h2>
 
-            <p>Quiero que sepas que estoy para ti. Que puedes contar conmigo en cada momento, en cada instante en que necesites apoyo, compañía o simplemente alguien que te recuerde lo especial que eres. No importa la distancia ni el tiempo: la amistad verdadera atraviesa todo eso.</p>
+            <p>Quiero que sepas que estoy para ti. Puedes contar conmigo en cualquier momento: para apoyo, compañía o simplemente para recordarte lo especial que eres. La distancia y el tiempo no alteran lo esencial; la amistad verdadera los atraviesa.</p>
 
-            <p>En este poco tiempo que hemos compartido, te has convertido en alguien muy importante para mí. Tu esencia, tu forma de ver el mundo y tu manera de iluminar con tu presencia han dejado una huella profunda. Cada charla, cada risa y cada silencio compartido me han mostrado lo valiosa que es nuestra conexión.</p>
+            <p>En el poco tiempo que hemos compartido te has vuelto muy importante para mí. Tu esencia, tu mirada y la forma en que iluminas con tu presencia han dejado una huella profunda. Cada charla en IG, cada risa y cada silencio compartido me han mostrado lo valiosa que es nuestra conexión.</p>
 
-            <p>Y aunque ahora me encuentre en Moquegua, quiero que sepas que mi regreso traerá consigo muchos detalles pensados con cariño, gestos que te hagan sentir especial y que te arranquen sonrisas sinceras. La distancia no enfría el afecto; lo hace más fuerte, más decidido.</p>
+            <p>Aunque ahora esté en Moquegua, quiero que sepas que mi regreso traerá detalles pensados con cariño: gestos que te hagan sentir especial y que te arranquen sonrisas sinceras. Espérame y verás que te haré reír.</p>
 
-            <p>Nuestra amistad nació de algo tan simple y a la vez tan grande: compartir la admiración por Gustavo Cerati. Sus canciones fueron el puente que nos unió, y ahora ese puente se ha convertido en camino para seguir conociéndonos y acompañarnos en lo que venga.</p>
+            <p>Nuestra amistad nació de algo sencillo y grande a la vez: la admiración por la música. Sus canciones fueron el puente que nos unió; hoy ese puente es camino para seguir acompañándonos.</p>
 
-            <p>No olvides nunca que te quiero mucho, que mi cariño por ti es sincero y que mi amistad es un refugio al que siempre podrás acudir. Esta carta es solo un reflejo de lo que siento, pero lo más importante está en los momentos que vendrán.</p>
+            <p>No olvides que te quiero mucho, que mi cariño es sincero y que mi hombro será siempre un refugio para ti. Esta carta es un reflejo de lo que siento, pero lo más importante está en los momentos que construiremos.</p>
 
-            <p><em>🌠 Así como Cerati cantaba que “mereces lo que sueñas”, yo sueño con verte feliz, con acompañarte en cada paso y con seguir construyendo esta amistad que ya se siente eterna.</em></p>
+            <p><em>🌠 Así como canta “mereces lo que sueñas”, yo sueño con verte feliz y acompañarte en cada paso.</em></p>
 
             <p class="signature">Con mucho cariño,<br>Benjamín 🌹</p>
           </div>
@@ -290,19 +287,22 @@
           </div>
 
           <div class="collage" aria-label="Collage de fotos de Gustavo Cerati">
-            <!-- Usamos las URLs públicas directamente -->
-            <img src="https://www.rockaxis.com/img/newsList/9389140.png" alt="Gustavo Cerati 1" loading="lazy" data-full="https://www.rockaxis.com/img/newsList/9389140.png">
-            <img src="https://cloudfront-us-east-1.images.arcpublishing.com/eluniverso/T2SAU27LFRAPDHI5CUU2D2R6LQ.jpg" alt="Gustavo Cerati 2" loading="lazy" data-full="https://cloudfront-us-east-1.images.arcpublishing.com/eluniverso/T2SAU27LFRAPDHI5CUU2D2R6LQ.jpg">
-            <img src="https://i.pinimg.com/736x/65/5a/30/655a304d6adcd1b14f3ea42b32fc1245.jpg" alt="Gustavo Cerati 3" loading="lazy" data-full="https://i.pinimg.com/736x/65/5a/30/655a304d6adcd1b14f3ea42b32fc1245.jpg">
-            <img src="https://lh4.googleusercontent.com/proxy/ltpFkOz6JXZD5C1WuBEgxEqswZrLm1lvlBeRZN7fJLPPaY1K6scA13XUWznJuugMI5Gur4lRAw_LOsAkjIfw8ds4" alt="Gustavo Cerati 4" loading="lazy" data-full="https://lh4.googleusercontent.com/proxy/ltpFkOz6JXZD5C1WuBEgxEqswZrLm1lvlBeRZN7fJLPPaY1K6scA13XUWznJuugMI5Gur4lRAw_LOsAkjIfw8ds4">
-            <img src="https://i.pinimg.com/736x/1b/1c/c2/1b1cc28f3cfe8db620c54a7d6abf422e.jpg" alt="Gustavo Cerati 5" loading="lazy" data-full="https://i.pinimg.com/736x/1b/1c/c2/1b1cc28f3cfe8db620c54a7d6abf422e.jpg">
-            <img src="https://wallpapercave.com/wp/wp4696835.jpg" alt="Gustavo Cerati 6" loading="lazy" data-full="https://wallpapercave.com/wp/wp4696835.jpg">
+            <!-- Imágenes enlazadas públicamente (puedes sustituir por tus assets locales) -->
+            <img src="https://www.rockaxis.com/img/newsList/9389140.png" alt="Foto 1" loading="lazy" data-full="https://www.rockaxis.com/img/newsList/9389140.png">
+            <img src="https://cloudfront-us-east-1.images.arcpublishing.com/eluniverso/T2SAU27LFRAPDHI5CUU2D2R6LQ.jpg" alt="Foto 2" loading="lazy" data-full="https://cloudfront-us-east-1.images.arcpublishing.com/eluniverso/T2SAU27LFRAPDHI5CUU2D2R6LQ.jpg">
+            <img src="https://i.pinimg.com/736x/65/5a/30/655a304d6adcd1b14f3ea42b32fc1245.jpg" alt="Foto 3" loading="lazy" data-full="https://i.pinimg.com/736x/65/5a/30/655a304d6adcd1b14f3ea42b32fc1245.jpg">
+            <img src="https://lh4.googleusercontent.com/proxy/ltpFkOz6JXZD5C1WuBEgxEqswZrLm1lvlBeRZN7fJLPPaY1K6scA13XUWznJuugMI5Gur4lRAw_LOsAkjIfw8ds4" alt="Foto 4" loading="lazy" data-full="https://lh4.googleusercontent.com/proxy/ltpFkOz6JXZD5C1WuBEgxEqswZrLm1lvlBeRZN7fJLPPaY1K6scA13XUWznJuugMI5Gur4lRAw_LOsAkjIfw8ds4">
+            <img src="https://i.pinimg.com/736x/1b/1c/c2/1b1cc28f3cfe8db620c54a7d6abf422e.jpg" alt="Foto 5" loading="lazy" data-full="https://i.pinimg.com/736x/1b/1c/c2/1b1cc28f3cfe8db620c54a7d6abf422e.jpg">
+            <img src="https://wallpapercave.com/wp/wp4696835.jpg" alt="Foto 6" loading="lazy" data-full="https://wallpapercave.com/wp/wp4696835.jpg">
           </div>
         </aside>
       </div>
 
       <footer>
         Página creada con cariño para Arit — estilo inspirado en Gustavo Cerati.
+        <div style="margin-top:8px; font-size:0.82rem; color:rgba(230,240,255,0.7)">
+          Si quieres que use imágenes locales en `assets/` (me encargo de descargarlas y optimizarlas) dímelo y lo subo en la rama <code>feature/cerati-images</code>.
+        </div>
       </footer>
     </div>
   </div>
@@ -313,7 +313,7 @@
   </div>
 
   <script>
-    // Fijar la imagen de fondo de la carta a la URL que pediste
+    // Fijar la imagen de fondo que solicitaste
     document.getElementById('fixed-bg').style.backgroundImage = "url('https://wallpapercave.com/wp/wp4696839.jpg')";
 
     // Lightbox básico
